@@ -46,6 +46,7 @@ class DefaultFirebaseOptions {
     messagingSenderId: '375581098039',
     projectId: 'notes-app-913f2',
     authDomain: 'notes-app-913f2.firebaseapp.com',
+    databaseURL: 'https://notes-app-913f2-default-rtdb.asia-southeast1.firebasedatabase.app/',
     storageBucket: 'notes-app-913f2.firebasestorage.app',
     measurementId: 'G-CMF1LNRLX6',
   );
